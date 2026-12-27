@@ -1,0 +1,11 @@
+# Secretos: nunca se suben
+.pgpass
+pgpass.conf
+.env
+*.env
+*.key
+*.pem
+# Respaldos y temporales
+*.dump
+*.backup
+*.log
