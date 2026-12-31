@@ -1,4 +1,4 @@
--- E4 · adm_guia, desde el equipo del administrador
+-- E4 · adm_guia, en la consola del servidor
 SELECT current_user AS cuenta, inet_client_addr() AS origen;
 -- PERMITIDO: cambiar el esquema actuando como el dueño (se deshace)
 BEGIN;
