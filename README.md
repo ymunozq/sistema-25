@@ -10,6 +10,7 @@ Guía turística de Los Ríos con datos ficticios: 19 tablas relacionadas en el 
 | `sql/01_esquema.sql`, `sql/02_datos_sinteticos.sql`, `sql/03_conteos.sql` | Esquema, datos y conteos para PostgreSQL |
 | `sql/sqlserver/` | Los mismos tres scripts para SQL Server |
 | `semana_5/ABD_S5_Tarea4.sql` | Funciones y triggers de la tarea de la semana 5 |
+| `semana_10/` | Roles, privilegios, cuentas por host y pruebas de la tarea de la semana 10 |
 | `config/` | Fragmentos de configuración, sin contraseñas |
 | `docs/ficha.md`, `docs/runbook.md` | Ficha técnica y operación del servicio |
 
