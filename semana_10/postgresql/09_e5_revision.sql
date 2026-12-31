@@ -45,8 +45,10 @@ FROM pg_default_acl d LEFT JOIN pg_namespace n ON n.oid = d.defaclnamespace
 ORDER BY 2, 3;
 
 -- ▶ E5.e · Reglas de acceso por host que está usando el servidor
-SELECT rule_number AS n, database AS base, user_name AS cuenta, address AS origen,
-       netmask AS mascara, auth_method AS metodo, error
+SELECT rule_number AS n, database AS base, user_name AS cuenta,
+       address || CASE netmask WHEN '255.255.255.255' THEN '/32' WHEN '255.255.255.0' THEN '/24'
+                               ELSE coalesce(' ' || netmask, '') END AS origen,
+       auth_method AS metodo, error
 FROM pg_hba_file_rules
 WHERE user_name && ARRAY['app_guia','con_reportes','res_respaldo','adm_guia']
 ORDER BY rule_number;
